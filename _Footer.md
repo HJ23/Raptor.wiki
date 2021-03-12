@@ -1,1 +1,1 @@
-Done you can use  Facebook API subdomain enumeration.
+Check out resources on right pane.
