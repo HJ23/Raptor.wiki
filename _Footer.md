@@ -1,1 +1,1 @@
-Check out resources on right pane.
+### Check out resources on right pane.
